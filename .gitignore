@@ -1,0 +1,52 @@
+# Python & uv
+__pycache__/
+*.py[codz]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+wheels/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Node / Web (for polyglot projects)
+node_modules/
+.next/
+.vite/
+.turbo/
+
+# Logs, caches & temporary artifacts
+*.log
+*.tmp
+*.bak
+.cache/
+tmp/
+
+# Secrets & local machine overrides (NEVER commit credentials)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+
+# OS & personal IDE files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.swp
+*.swo

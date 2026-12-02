@@ -1,0 +1,9 @@
+{
+  "AGENTS.md": { "max_lines": 100, "max_chars": 4500 },
+  "README.md": { "max_lines": 130, "max_chars": 5500 },
+  "docs/README.md": { "max_lines": 60, "max_chars": 3000 },
+  "docs/AGENTS.md": { "max_lines": 90, "max_chars": 4200 },
+  "docs/development.md": { "max_lines": 130, "max_chars": 6000 },
+  "docs/testing.md": { "max_lines": 120, "max_chars": 5500 },
+  "docs/defensive-patterns.md": { "max_lines": 120, "max_chars": 5500 }
+}

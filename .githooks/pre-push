@@ -1,0 +1,5 @@
+#!/usr/bin/env sh
+set -eu
+
+# Pre-push runs the full harness gate suite + registered tests (same entry point as CI)
+python scripts/run_gates.py --run-tests

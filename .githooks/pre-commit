@@ -1,0 +1,6 @@
+#!/usr/bin/env sh
+set -eu
+
+# Fast local pre-commit checks: whitespace/EOF on staged diff + fast doc/hygiene gates
+git diff --cached --check
+python scripts/run_gates.py --gate doc_budgets --gate md_links --gate repo_hygiene
